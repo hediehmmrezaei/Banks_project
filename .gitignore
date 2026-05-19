@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+code_log.txt
+Banks.db
+Largest_banks_data.csv
